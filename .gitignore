@@ -1,0 +1,48 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local datasets and private experiment materials
+csv_data/
+data/
+*.xlsx
+Manuscript*.docx
+
+# Generated segmentation / training / HPO outputs
+segmentation_breakpoints.csv
+segmentation_breakpoints_channels.csv
+results/
+hpo/
+logs/
+WDS_results/
+WDS_hpo/
+*.zip
+
+# Model checkpoints and numerical dumps
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.npz
+
+# Generated figures/tables
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Local smoke-test outputs
+_segmentation_smoke*.csv
+Run_all.sh.txt
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
